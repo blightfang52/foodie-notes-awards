@@ -1,4 +1,4 @@
-// node --test tools/  (run by the workflow before each build)
+// node --test tools/parse.test.mjs  (run by the workflow before each build)
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readPage, location, award, yearOf } from './parse.mjs';

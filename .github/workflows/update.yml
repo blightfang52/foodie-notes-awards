@@ -30,7 +30,7 @@ jobs:
         with:
           node-version: '24'
       - name: Test the reader
-        run: node --test tools/
+        run: node --test tools/parse.test.mjs
       - name: Build and check
         env:
           DRY_RUN: ${{ inputs.dry_run }}
