@@ -29,6 +29,8 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '24'
+      - name: Test the reader
+        run: node --test tools/
       - name: Build and check
         env:
           DRY_RUN: ${{ inputs.dry_run }}
