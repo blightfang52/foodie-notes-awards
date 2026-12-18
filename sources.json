@@ -1,0 +1,16 @@
+{
+  "comment": "Wikipedia's lists read by tools/build.mjs. state: the page's state when a row's location doesn't say. headingStates: section headings that name a city, not a state.",
+  "pages": [
+    { "id": "stars-ca", "title": "List of Michelin-starred restaurants in California", "state": "CA" },
+    { "id": "stars-il", "title": "List of Michelin-starred restaurants in Chicago", "state": "IL" },
+    { "id": "stars-co", "title": "List of Michelin-starred restaurants in Colorado", "state": "CO" },
+    { "id": "stars-fl", "title": "List of Michelin-starred restaurants in Florida", "state": "FL" },
+    { "id": "stars-ny", "title": "List of Michelin-starred restaurants in New York City", "state": "NY" },
+    { "id": "stars-tx", "title": "List of Michelin-starred restaurants in Texas", "state": "TX" },
+    { "id": "stars-dc", "title": "List of Michelin-starred restaurants in Washington, D.C.", "state": "DC" },
+    { "id": "stars-south", "title": "List of Michelin-starred restaurants in the American South" },
+    { "id": "stars-southwest", "title": "List of Michelin-starred restaurants in the American Southwest" },
+    { "id": "stars-northeast", "title": "List of Michelin-starred restaurants in American Northeast Cities", "headingStates": { "Boston": "MA", "Philadelphia": "PA" } },
+    { "id": "bib-us", "title": "List of Michelin Bib Gourmand restaurants in the United States" }
+  ]
+}
